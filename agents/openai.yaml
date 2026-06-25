@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Log Maintenance"
+  short_description: "Diagnose and control Codex SQLite log growth."
+  default_prompt: "Use $codex-log-maintenance to diagnose Codex log growth and block excessive TRACE entries."
